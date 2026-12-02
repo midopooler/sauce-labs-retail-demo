@@ -1,0 +1,31 @@
+# Runs the Playwright suite on Sauce Labs (EU Central 1).
+# Credentials come from SAUCE_USERNAME and SAUCE_ACCESS_KEY env vars.
+apiVersion: v1alpha
+kind: playwright
+sauce:
+  region: eu-central-1
+  concurrency: 1
+  metadata:
+    build: retail-demo-web-$BUILD_LABEL
+    tags:
+      - retail-demo
+      - playwright
+rootDir: ./
+playwright:
+  version: 1.63.0
+  configFile: playwright.config.ts
+env:
+  SAUCE_VM: "true"
+  BASE_URL: https://midopooler.github.io/couchbase-lite-retail-demo/
+suites:
+  - name: "Retail demo inventory (Chrome, Windows 11)"
+    platformName: "Windows 11"
+    testMatch: ["tests/.*.spec.ts"]
+    params:
+      browserName: "chromium"
+artifacts:
+  download:
+    when: always
+    match:
+      - "*"
+    directory: ./artifacts

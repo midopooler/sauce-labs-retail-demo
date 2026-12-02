@@ -1,0 +1,13 @@
+{
+  "name": "retail-demo-android-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Appium tests for the Couchbase Lite Retail Demo Android app on Sauce Labs real devices.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 --test-reporter=spec \"tests/**/*.test.js\""
+  },
+  "devDependencies": {
+    "webdriverio": "^9.32.0"
+  }
+}

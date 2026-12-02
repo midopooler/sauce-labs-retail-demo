@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.apk
+*.aab
+test-results/
+playwright-report/
+__assets__/
+.DS_Store
+artifacts/
+app/
+app-android/

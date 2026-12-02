@@ -1,0 +1,14 @@
+{
+  "name": "retail-demo-web-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Playwright tests for the Couchbase Lite Retail Demo web app, run locally and on Sauce Labs.",
+  "scripts": {
+    "test": "playwright test",
+    "test:sauce": "saucectl run"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "saucectl": "^0.217.0"
+  }
+}
