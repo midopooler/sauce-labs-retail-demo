@@ -14,7 +14,11 @@ This repo tests the Couchbase Lite Retail Demo on Sauce Labs. It has a Playwrigh
 | 3. Bug injected | Web, 3 Playwright tests | Chrome 153, Windows 11 | Fail 2/3 | [job](https://app.eu-central-1.saucelabs.com/tests/31e3cbfd9e5947c38dd4fdf9eca92b62) |
 | 4. Bug fixed | Web, 3 Playwright tests | Chrome 153, Windows 11 | Pass 3/3 | [job](https://app.eu-central-1.saucelabs.com/tests/0e502927c5b04d979000d1ef820f9893) |
 
-Sauce job pages are visible to the account's team only. Every run, including two failed first tries caused by test setup, is in [docs/RESULTS.md](docs/RESULTS.md).
+Sauce job pages need a Sauce login to open. Real-device jobs cannot be shared outside the account at all, because Sauce supports sharing only for virtual-device jobs. These frames are taken from the two real-device job videos:
+
+![Android real device on Sauce: login, inventory, search for salmon](docs/android-real-device.png)
+
+Every run, including two failed first tries caused by test setup, is in [docs/RESULTS.md](docs/RESULTS.md).
 
 ## What the tests check
 

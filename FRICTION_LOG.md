@@ -31,6 +31,9 @@ Times are IST. Each line says what happened, how long it cost and what we did.
 | 2026-12-02 11:28 | Sauce MCP, Failure Analysis | `get_root_causes` returned no results for the failed build, and `get_errors` returned 0 errors. Unclear whether Failure Analysis is off on the trial or needs more history. | 2 min | Logged. Worth asking Sauce. |
 | 2026-12-02 11:30 | Sauce MCP, Insights | `ask_insights` answers plain-English questions on the trial, but a job from 3 minutes earlier was missing. Insights data lags, so it cannot help with a failure that just happened. | 2 min | Logged. |
 | 2026-12-02 11:30 | Bug demo | Full loop: bug deployed, caught on Sauce (2/3), diagnosed from Sauce artifacts, fixed, green on Sauce (3/3). About 5 minutes of clock time from deploy to green. | none | |
+| 2026-12-02 11:45 | Sharing results | Setting a job to `public: true` through the REST API stores it as `share`, but a logged-out visitor still sees the login page. A working link needs an `auth` token, an HMAC-MD5 of the job ID that you compute yourself. | 5 min | Generated per-job `?auth=` links and checked them in a logged-out browser. |
+| 2026-12-02 11:47 | Sharing results | Real-device jobs cannot be shared at all. The VM visibility endpoint returns 404 for them, and the docs say sharing is VM only. Showing real-device results to someone outside the account means downloading the video. | 5 min | Took frames from the job videos with ffmpeg for the README. |
+| 2026-12-02 11:50 | Sharing results | A shared job page shows the owner's username. For a trial created with Google sign-in, that username is built from the user's email, so sharing a job also shares part of an email address. | 2 min | Held the share links back from the public README until the user decides. |
 
 ## Time to first green, measured
 
